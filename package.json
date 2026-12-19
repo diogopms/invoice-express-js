@@ -51,7 +51,7 @@
   },
   "devDependencies": {
     "@hey-api/openapi-ts": "^0.99.0",
-    "prettier": "^3.9.6",
+    "prettier": "^3.10.3",
     "typescript": "^6.0.3"
   },
   "engines": {
@@ -60,7 +60,11 @@
   "packageManager": "pnpm@9.11.0+sha512.0a203ffaed5a3f63242cd064c8fb5892366c103e328079318f78062f24ea8c9d50bc6a47aa3567cabefd824d170e78fa2745ed1f16b132e16436146b7688f19b",
   "pnpm": {
     "overrides": {
-      "js-yaml@4": "^4.3.2"
+      "js-yaml@4": "^4.3.2",
+      "cross-spawn@>=7.0.0 <7.1.0": ">=7.1.0",
+      "cross-spawn@>=7.0.4 <7.1.0": ">=7.1.0",
+      "cross-spawn@>=7.0.0 <7.1.1": ">=7.1.1",
+      "semver@>=7.0.0 <7.8.6": ">=7.8.6"
     }
   }
 }
